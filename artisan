@@ -1,0 +1,5 @@
+#!/usr/bin/env php
+<?php
+// Dummy artisan file to bypass Plesk Laravel Toolkit during deployment.
+// Next.js projects do not use artisan, but this prevents Plesk from crashing.
+exit(0);
