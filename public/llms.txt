@@ -1,0 +1,20 @@
+# DetaSoft
+
+> Dijital dünyada iz bırakan projeler üretiyoruz.
+
+DetaSoft, yüksek performanslı bir yazılım ve dijital evrim stüdyosudur. Hassasiyet ve insan odaklı tasarımla karmaşık dijital ürünler inşa ediyoruz. Modern mühendislik ve mükemmel hassasiyet ile çalışıyoruz.
+
+## Hizmetlerimiz
+
+- **UI/UX Mimarisi**: İnsan sezgisi ile dijital karmaşıklık arasındaki boşluğu kapatan yaşayan tasarım sistemleri oluşturuyoruz.
+- **Sistem Mühendisliği / Çekirdek Mühendislik**: Kararlılıktan ödün vermeden küresel ölçekte büyüyen yüksek performanslı arka uç altyapıları oluşturuyoruz.
+- **Kurumsal Kimlik / Marka Kimliği Tasarımı**: Markanızın benzersiz DNA'sını son teknoloji hareket, renk ve etkileşim modelleriyle tanımlıyoruz.
+
+## Uzmanlık Alanlarımız
+Web Tasarım, Mobil Uygulama Geliştirme, Özel Yazılım Geliştirme, E-Ticaret Sistemleri, Fintech Çözümleri, Kurumsal Yönetim Panelleri ve SEO Mimarisi. 
+
+Tüm Türkiye'de 81 ilde aktif olarak dijital çözüm ortaklığı yapmaktayız.
+
+## İletişim
+- **Web Sitesi**: https://detasoft.com.tr
+- **E-posta**: info@detasoft.com.tr
